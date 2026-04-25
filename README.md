@@ -26,3 +26,6 @@ This project focuses on forecasting future sales using historical data and visua
 
 ## 🚀 Outcome
 This project helps businesses understand trends and make informed decisions using predictive analytics.
+
+## Live Dashboard Link
+https://public.tableau.com/app/profile/venkatesh.amudalapalli/viz/FT_1_17770965719360/Dashboard1?publish=yes
